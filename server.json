@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Flag contract clause risks, missing clauses and redlines. Rule-based, not legal advice.",
+  "name": "io.github.danielpanda19960118/clauseguard-mcp",
+  "packages": [
+    {
+      "identifier": "clauseguard-mcp-server",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "registryType": "npm",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "1.0.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/danielpanda19960118/clauseguard-mcp"
+  },
+  "title": "ClauseGuard Contract Review",
+  "version": "1.0.0",
+  "websiteUrl": "https://clauseguard-demo.pages.dev"
+}

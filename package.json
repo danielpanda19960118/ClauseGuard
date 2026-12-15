@@ -1,0 +1,40 @@
+{
+  "author": "DanielVerse",
+  "bin": {
+    "clauseguard-mcp-server": "index.js"
+  },
+  "description": "Free MCP server for contract clause risk flagging: review, segment clauses, find missing clauses, compare versions, suggest redlines. Rule-based, not legal advice.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "index.js",
+    "lib/core.js",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "homepage": "https://clauseguard-demo.pages.dev",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "contract-review",
+    "clauses",
+    "legal-tech",
+    "redline",
+    "risk"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "mcpName": "io.github.danielpanda19960118/clauseguard-mcp",
+  "name": "clauseguard-mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielpanda19960118/clauseguard-mcp.git"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test/server.test.js"
+  },
+  "version": "1.0.0"
+}
